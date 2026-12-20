@@ -1,0 +1,109 @@
+body {
+    font-family: sans-serif;
+}
+
+header {
+    padding: 40px 0 40px 25px;
+    background-image: linear-gradient(to right, #5ccccc,white,#5ccccc);
+}
+
+h1 {
+    background-image: linear-gradient(to right, blue, white, blue);
+    text-align: center;
+    height: 70px;
+    padding-top: 30px;
+    font-size: 56px;
+    padding-bottom: 80px;
+}
+
+h1:hover {
+    background-image: linear-gradient(to right, white, blue, white);
+    font-size: 66px;
+}
+
+ol {
+    background-color: blueviolet;
+    width: 260px;
+    padding-right: 20px;
+    font-size: 18px;
+}
+
+ol:hover {
+    box-shadow: 15px 15px 0 0 lightblue;
+    transition: all 0.4s linear;
+    background-color: cyan;
+}
+
+img {
+    opacity: 0.5;
+}
+
+img:hover {
+    opacity: 1;
+}
+
+p {
+    font-size: 24px;
+    background-image: linear-gradient(to right, green, lightgreen, green);
+    height: 30px;
+}
+
+p:hover {
+    background-image: linear-gradient(to right, lightgreen, green, lightgreen);
+    box-shadow: 0 30px 0 0 darkgreen,0 30px 0 0 green, 0 30px 0 0 lightgreen;
+    transition: all 0.5s linear;
+    color: white;
+}
+
+.text-big {
+    font-size: 35px;
+}
+
+.link-header {
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    background-image: linear-gradient(white, lightblue);
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.link-header:hover {
+    box-shadow: 0 10px 5px 0 blue, 0 10px 5px 0 navy;
+    transition: all 1s linear;
+}
+
+.link-nav {
+    background-image: linear-gradient(red, darkred, red);
+    width: 75px;
+    height: 85px;
+    font-size: 20px;
+    margin-top: 22px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.link-nav:hover {
+    box-shadow: 0 15px 0 0 black;
+    transition: all 1.0s linear;
+}
+
+h2 {
+    background-image: linear-gradient(blue, lightblue, darkblue);
+}
+
+footer {
+    padding-left: 20px;
+    background-color: darkblue;
+}
+
+h2:hover {
+    background-image: linear-gradient(lightblue, darkblue, blue);
+    color: white;
+    transition: all 0.5s linear;
+}
+
+.link-text:hover {
+    color: cyan;
+    transition: all 1.5 linear;
+}
